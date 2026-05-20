@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F5F7F8">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculadora de IMC"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#232D3F"
+        android:layout_gravity="center"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Peso (kg)"
+        android:textColor="#7A8A85"
+        android:textStyle="bold" />
+    <EditText
+        android:id="@+id/txtPeso"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:inputType="numberDecimal"
+        android:hint="Ej. 70.5"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginBottom="20dp"
+        android:padding="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estatura (metros)"
+        android:textColor="#7A8A85"
+        android:textStyle="bold" />
+    <EditText
+        android:id="@+id/txtEstatura"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:inputType="numberDecimal"
+        android:hint="Ej. 1.75"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginBottom="40dp"
+        android:padding="10dp"/>
+
+    <Button
+        android:id="@+id/btnCalcular"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="CALCULAR IMC"
+        android:backgroundTint="#005B41"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+</LinearLayout>
